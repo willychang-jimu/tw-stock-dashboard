@@ -1,20 +1,16 @@
 {
   "version": 4,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "mode": "tech",
   "regime": {
-    "date": "2026-12-02",
-    "breadth": 0.2387,
-    "above": 259,
-    "total": 1085,
+    "date": "2026-12-03",
+    "breadth": 0.4363,
+    "above": 473,
+    "total": 1084,
     "threshold": 0.3,
-    "regime": "panic",
-    "label": "全市場恐慌（跌深反彈啟動）",
+    "regime": "normal",
+    "label": "一般／多頭（不推跌深反彈，核心持有0050）",
     "history": [
-      {
-        "date": "2026-09-02",
-        "breadth": 0.5
-      },
       {
         "date": "2026-09-03",
         "breadth": 0.3659
@@ -250,6 +246,10 @@
       {
         "date": "2026-12-02",
         "breadth": 0.2387
+      },
+      {
+        "date": "2026-12-03",
+        "breadth": 0.4363
       }
     ]
   },
@@ -261,8 +261,8 @@
       "evidence_level": "validated",
       "evidence_note": "已驗證（僅限恐慌期）：市場寬度<30%時進場，碰布林上軌停利/跌10%停損/最多40天，隨機樣本勝率61%、每筆平均+3.5%，前後兩段皆為正",
       "evidence_caveat": "大盤強時單獨跌深的股票反而賠錢（盈虧比0.5~0.7），所以非恐慌期不推播；資料只有2年，最差單筆-19%（跌停賣不掉時停損會失效）",
-      "active": true,
-      "inactive_reason": null,
+      "active": false,
+      "inactive_reason": "目前不是全市場恐慌期，跌深反彈暫停推薦（今天有0檔符合技術條件，但大盤強時單獨跌深的股票歷史上是賠錢的）",
       "suppressed_count": 0,
       "count": 0,
       "picks": []
@@ -284,20 +284,20 @@
           "code": "2466",
           "matched": true,
           "reasons": [
-            "近120日漲幅+821.5%，全市場前20名"
+            "近120日漲幅+850.0%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 411.0,
-          "return_pct": 821.5,
+          "current": 418.0,
+          "return_pct": 850.0,
           "lookback_days": 120,
-          "avg_turnover": 1081444101,
-          "ma20": 382.65,
+          "avg_turnover": 1131783877,
+          "ma20": 387.02,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 1,
           "name": "冠西電",
           "industry": "光電業",
-          "pct": -5.949656750572083
+          "pct": 1.70316301703163
         },
         {
           "strategy": "leaders",
@@ -305,41 +305,41 @@
           "code": "2033",
           "matched": true,
           "reasons": [
-            "近120日漲幅+319.4%，全市場前20名"
+            "近120日漲幅+337.2%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 66.9,
-          "return_pct": 319.4,
+          "current": 68.2,
+          "return_pct": 337.2,
           "lookback_days": 120,
-          "avg_turnover": 275034394,
-          "ma20": 71.26,
+          "avg_turnover": 255418541,
+          "ma20": 70.81,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 2,
           "name": "佳大",
           "industry": "鋼鐵工業",
-          "pct": 1.210287443267776
+          "pct": 1.9431988041853512
         },
         {
           "strategy": "leaders",
           "strategy_label": "強勢股觀察",
-          "code": "6957",
+          "code": "6225",
           "matched": true,
           "reasons": [
-            "近120日漲幅+141.0%，全市場前20名"
+            "近120日漲幅+316.9%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 461.5,
-          "return_pct": 141.0,
+          "current": 98.6,
+          "return_pct": 316.9,
           "lookback_days": 120,
-          "avg_turnover": 240214895,
-          "ma20": 415.62,
+          "avg_turnover": 10534390,
+          "ma20": 81.99,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 3,
-          "name": "裕慶-KY",
-          "industry": "其他業",
-          "pct": 0.9846827133479212
+          "name": "天瀚",
+          "industry": "光電業",
+          "pct": 9.921962095875141
         },
         {
           "strategy": "leaders",
@@ -347,41 +347,41 @@
           "code": "1303",
           "matched": true,
           "reasons": [
-            "近120日漲幅+128.8%，全市場前20名"
+            "近120日漲幅+162.7%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 254.0,
-          "return_pct": 128.8,
+          "current": 274.5,
+          "return_pct": 162.7,
           "lookback_days": 120,
-          "avg_turnover": 25971469022,
-          "ma20": 259.55,
-          "above_ma60": false,
+          "avg_turnover": 25581620549,
+          "ma20": 259.45,
+          "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 4,
           "name": "南亞",
           "industry": "塑膠工業",
-          "pct": -4.868913857677903
+          "pct": 8.070866141732283
         },
         {
           "strategy": "leaders",
           "strategy_label": "強勢股觀察",
-          "code": "1709",
+          "code": "6957",
           "matched": true,
           "reasons": [
-            "近120日漲幅+98.8%，全市場前20名"
+            "近120日漲幅+150.1%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 41.15,
-          "return_pct": 98.8,
+          "current": 479.0,
+          "return_pct": 150.1,
           "lookback_days": 120,
-          "avg_turnover": 850809192,
-          "ma20": 44.74,
-          "above_ma60": false,
+          "avg_turnover": 227243591,
+          "ma20": 417.7,
+          "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 5,
-          "name": "和益",
-          "industry": "化學工業",
-          "pct": -6.264236902050115
+          "name": "裕慶-KY",
+          "industry": "其他業",
+          "pct": 3.791982665222102
         },
         {
           "strategy": "leaders",
@@ -389,41 +389,41 @@
           "code": "6213",
           "matched": true,
           "reasons": [
-            "近120日漲幅+98.1%，全市場前20名"
+            "近120日漲幅+122.8%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 516.0,
-          "return_pct": 98.1,
+          "current": 567.0,
+          "return_pct": 122.8,
           "lookback_days": 120,
-          "avg_turnover": 9103867376,
-          "ma20": 478.1,
+          "avg_turnover": 8478873974,
+          "ma20": 475.85,
           "above_ma60": false,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 6,
           "name": "聯茂",
           "industry": "電子零組件業",
-          "pct": 7.724425887265135
+          "pct": 9.883720930232558
         },
         {
           "strategy": "leaders",
           "strategy_label": "強勢股觀察",
-          "code": "6226",
+          "code": "1709",
           "matched": true,
           "reasons": [
-            "近120日漲幅+92.6%，全市場前20名"
+            "近120日漲幅+110.9%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 26.2,
-          "return_pct": 92.6,
+          "current": 42.6,
+          "return_pct": 110.9,
           "lookback_days": 120,
-          "avg_turnover": 129183838,
-          "ma20": 28.99,
+          "avg_turnover": 779758170,
+          "ma20": 44.45,
           "above_ma60": false,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 7,
-          "name": "光鼎",
-          "industry": "光電業",
-          "pct": -5.415162454873646
+          "name": "和益",
+          "industry": "化學工業",
+          "pct": 3.523693803159174
         },
         {
           "strategy": "leaders",
@@ -431,20 +431,41 @@
           "code": "6672",
           "matched": true,
           "reasons": [
-            "近120日漲幅+90.5%，全市場前20名"
+            "近120日漲幅+106.6%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 423.0,
-          "return_pct": 90.5,
+          "current": 452.5,
+          "return_pct": 106.6,
           "lookback_days": 120,
-          "avg_turnover": 4636771491,
-          "ma20": 440.23,
-          "above_ma60": false,
+          "avg_turnover": 4334663816,
+          "ma20": 436.4,
+          "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 8,
           "name": "騰輝電子-KY",
           "industry": "電子零組件業",
-          "pct": -1.627906976744186
+          "pct": 6.973995271867612
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "6226",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+99.3%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 27.1,
+          "return_pct": 99.3,
+          "lookback_days": 120,
+          "avg_turnover": 120321498,
+          "ma20": 28.62,
+          "above_ma60": false,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 9,
+          "name": "光鼎",
+          "industry": "光電業",
+          "pct": 3.435114503816793
         },
         {
           "strategy": "leaders",
@@ -452,41 +473,20 @@
           "code": "6108",
           "matched": true,
           "reasons": [
-            "近120日漲幅+82.2%，全市場前20名"
+            "近120日漲幅+98.2%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 35.35,
-          "return_pct": 82.2,
+          "current": 38.85,
+          "return_pct": 98.2,
           "lookback_days": 120,
-          "avg_turnover": 220302481,
-          "ma20": 34.79,
-          "above_ma60": true,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 9,
-          "name": "競國",
-          "industry": "電子零組件業",
-          "pct": -4.973118279569892
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "2254",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+72.0%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 113.0,
-          "return_pct": 72.0,
-          "lookback_days": 120,
-          "avg_turnover": 349658101,
-          "ma20": 110.3,
+          "avg_turnover": 231757837,
+          "ma20": 35.28,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 10,
-          "name": "巨鎧精密-創",
-          "industry": "",
-          "pct": 0.8928571428571428
+          "name": "競國",
+          "industry": "電子零組件業",
+          "pct": 9.900990099009901
         },
         {
           "strategy": "leaders",
@@ -494,41 +494,20 @@
           "code": "6933",
           "matched": true,
           "reasons": [
-            "近120日漲幅+63.6%，全市場前20名"
+            "近120日漲幅+90.6%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 274.0,
-          "return_pct": 63.6,
+          "current": 295.5,
+          "return_pct": 90.6,
           "lookback_days": 120,
-          "avg_turnover": 470554104,
-          "ma20": 290.7,
+          "avg_turnover": 424294450,
+          "ma20": 287.05,
           "above_ma60": false,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 11,
           "name": "AMAX-KY",
           "industry": "電腦及週邊設備業",
-          "pct": -2.8368794326241136
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "6782",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+57.6%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 316.0,
-          "return_pct": 57.6,
-          "lookback_days": 120,
-          "avg_turnover": 267423234,
-          "ma20": 286.23,
-          "above_ma60": true,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 12,
-          "name": "視陽",
-          "industry": "生技醫療業",
-          "pct": -3.3639143730886847
+          "pct": 7.846715328467154
         },
         {
           "strategy": "leaders",
@@ -536,62 +515,41 @@
           "code": "2468",
           "matched": true,
           "reasons": [
-            "近120日漲幅+54.0%，全市場前20名"
+            "近120日漲幅+85.1%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 68.9,
-          "return_pct": 54.0,
+          "current": 75.7,
+          "return_pct": 85.1,
           "lookback_days": 120,
-          "avg_turnover": 2757907387,
-          "ma20": 66.74,
+          "avg_turnover": 2850472340,
+          "ma20": 67.48,
+          "above_ma60": true,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 12,
+          "name": "華經",
+          "industry": "資訊服務業",
+          "pct": 9.869375907111754
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "2254",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+71.0%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 113.0,
+          "return_pct": 71.0,
+          "lookback_days": 120,
+          "avg_turnover": 349520525,
+          "ma20": 110.58,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 13,
-          "name": "華經",
-          "industry": "資訊服務業",
-          "pct": -3.3660589060308546
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "2305",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+50.8%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 34.0,
-          "return_pct": 50.8,
-          "lookback_days": 120,
-          "avg_turnover": 170052698,
-          "ma20": 36.84,
-          "above_ma60": false,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 14,
-          "name": "全友",
-          "industry": "電腦及週邊設備業",
-          "pct": -3.6827195467422102
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "1808",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+50.4%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 43.55,
-          "return_pct": 50.4,
-          "lookback_days": 120,
-          "avg_turnover": 81520986,
-          "ma20": 35.45,
-          "above_ma60": true,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 15,
-          "name": "潤隆",
-          "industry": "建材營造業",
-          "pct": 4.062126642771805
+          "name": "巨鎧精密-創",
+          "industry": "",
+          "pct": 0.0
         },
         {
           "strategy": "leaders",
@@ -599,20 +557,20 @@
           "code": "3605",
           "matched": true,
           "reasons": [
-            "近120日漲幅+50.1%，全市場前20名"
+            "近120日漲幅+67.3%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 114.5,
-          "return_pct": 50.1,
+          "current": 125.5,
+          "return_pct": 67.3,
           "lookback_days": 120,
-          "avg_turnover": 906058142,
-          "ma20": 112.49,
+          "avg_turnover": 991137105,
+          "ma20": 110.77,
           "above_ma60": false,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 16,
+          "rank": 14,
           "name": "宏致",
           "industry": "電子零組件業",
-          "pct": 9.569377990430622
+          "pct": 9.606986899563319
         },
         {
           "strategy": "leaders",
@@ -620,41 +578,41 @@
           "code": "6505",
           "matched": true,
           "reasons": [
-            "近120日漲幅+49.0%，全市場前20名"
+            "近120日漲幅+62.9%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 85.7,
-          "return_pct": 49.0,
+          "current": 90.1,
+          "return_pct": 62.9,
           "lookback_days": 120,
-          "avg_turnover": 2020857557,
-          "ma20": 87.85,
+          "avg_turnover": 1954133916,
+          "ma20": 87.47,
           "above_ma60": false,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 17,
+          "rank": 15,
           "name": "台塑化",
           "industry": "油電燃氣業",
-          "pct": -4.777777777777778
+          "pct": 5.134189031505252
         },
         {
           "strategy": "leaders",
           "strategy_label": "強勢股觀察",
-          "code": "3443",
+          "code": "1808",
           "matched": true,
           "reasons": [
-            "近120日漲幅+45.0%，全市場前20名"
+            "近120日漲幅+62.6%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 6380.0,
-          "return_pct": 45.0,
+          "current": 46.25,
+          "return_pct": 62.6,
           "lookback_days": 120,
-          "avg_turnover": 19784194959,
-          "ma20": 6505.0,
-          "above_ma60": false,
+          "avg_turnover": 96393357,
+          "ma20": 36.06,
+          "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 18,
-          "name": "創意",
-          "industry": "半導體業",
-          "pct": 3.7398373983739837
+          "rank": 16,
+          "name": "潤隆",
+          "industry": "建材營造業",
+          "pct": 6.199770378874858
         },
         {
           "strategy": "leaders",
@@ -662,41 +620,83 @@
           "code": "2465",
           "matched": true,
           "reasons": [
-            "近120日漲幅+43.2%，全市場前20名"
+            "近120日漲幅+60.9%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 122.0,
-          "return_pct": 43.2,
+          "current": 134.0,
+          "return_pct": 60.9,
           "lookback_days": 120,
-          "avg_turnover": 1649012072,
-          "ma20": 129.6,
+          "avg_turnover": 1634034454,
+          "ma20": 130.05,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 19,
+          "rank": 17,
           "name": "麗臺",
           "industry": "電腦及週邊設備業",
-          "pct": -2.4
+          "pct": 9.836065573770492
         },
         {
           "strategy": "leaders",
           "strategy_label": "強勢股觀察",
-          "code": "9933",
+          "code": "2305",
           "matched": true,
           "reasons": [
-            "近120日漲幅+39.0%，全市場前20名"
+            "近120日漲幅+57.1%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 58.6,
-          "return_pct": 39.0,
+          "current": 35.35,
+          "return_pct": 57.1,
           "lookback_days": 120,
-          "avg_turnover": 1158242995,
-          "ma20": 52.45,
+          "avg_turnover": 161336640,
+          "ma20": 36.16,
+          "above_ma60": false,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 18,
+          "name": "全友",
+          "industry": "電腦及週邊設備業",
+          "pct": 3.970588235294118
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "6782",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+56.9%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 314.5,
+          "return_pct": 56.9,
+          "lookback_days": 120,
+          "avg_turnover": 268348617,
+          "ma20": 289.05,
+          "above_ma60": true,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 19,
+          "name": "視陽",
+          "industry": "生技醫療業",
+          "pct": -0.4746835443037975
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "2471",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+53.4%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 82.2,
+          "return_pct": 53.4,
+          "lookback_days": 120,
+          "avg_turnover": 875368255,
+          "ma20": 64.26,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 20,
-          "name": "中鼎",
-          "industry": "其他業",
-          "pct": -0.8460236886632826
+          "name": "資通",
+          "industry": "資訊服務業",
+          "pct": 9.893048128342247
         }
       ]
     }
