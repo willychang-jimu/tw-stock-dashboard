@@ -1,20 +1,16 @@
 {
   "version": 4,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "mode": "tech",
   "regime": {
-    "date": "2026-12-14",
-    "breadth": 0.2211,
-    "above": 239,
-    "total": 1081,
+    "date": "2026-12-15",
+    "breadth": 0.1961,
+    "above": 211,
+    "total": 1076,
     "threshold": 0.3,
     "regime": "panic",
     "label": "全市場恐慌（跌深反彈啟動）",
     "history": [
-      {
-        "date": "2026-09-14",
-        "breadth": 0.243
-      },
       {
         "date": "2026-09-15",
         "breadth": 0.1779
@@ -250,6 +246,10 @@
       {
         "date": "2026-12-14",
         "breadth": 0.2211
+      },
+      {
+        "date": "2026-12-15",
+        "breadth": 0.1961
       }
     ]
   },
@@ -264,72 +264,40 @@
       "active": true,
       "inactive_reason": null,
       "suppressed_count": 0,
-      "count": 10,
+      "count": 13,
       "picks": [
         {
           "strategy": "reversal",
           "strategy_label": "跌深反彈",
-          "code": "2439",
+          "code": "3189",
           "matched": true,
           "reasons": [
-            "RSI 26 超賣",
-            "接近布林下軌（1.0%）",
-            "RSI翻揚（動能轉折）"
+            "RSI 28 超賣",
+            "觸及布林下軌",
+            "籌碼背離（放量下跌但法人買超）"
           ],
           "evidence_level": "validated",
-          "rsi": 26.1,
-          "band_touch": "near",
-          "dist_to_lower_pct": 0.97,
-          "bonus_count": 1,
-          "current": 53.1,
-          "ma5": 55.14,
-          "ma20": 60.78,
-          "bb_lower": 52.59,
-          "bb_upper": 68.97,
-          "exit_plan": {
-            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 68.97,
-            "stop_pct": 10.0,
-            "stop_price_ref": 47.79,
-            "max_hold_days": 40
-          },
-          "exit_hint": "碰布林上軌停利（今天約68.97）；跌破買進價10%停損；最多持有40個交易日",
-          "name": "美律",
-          "industry": "通信網路業",
-          "pct": 0.5681818181818181,
-          "rank": 1
-        },
-        {
-          "strategy": "reversal",
-          "strategy_label": "跌深反彈",
-          "code": "2376",
-          "matched": true,
-          "reasons": [
-            "RSI 23 超賣",
-            "觸及布林下軌"
-          ],
-          "evidence_level": "validated",
-          "rsi": 23.0,
+          "rsi": 28.1,
           "band_touch": "touched",
-          "dist_to_lower_pct": -5.06,
-          "bonus_count": 0,
-          "current": 209.0,
-          "ma5": 232.9,
-          "ma20": 257.7,
-          "bb_lower": 220.15,
-          "bb_upper": 295.25,
+          "dist_to_lower_pct": -0.85,
+          "bonus_count": 1,
+          "current": 389.0,
+          "ma5": 438.5,
+          "ma20": 516.4,
+          "bb_lower": 392.32,
+          "bb_upper": 640.48,
           "exit_plan": {
             "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 295.25,
+            "target_price_today": 640.48,
             "stop_pct": 10.0,
-            "stop_price_ref": 188.1,
+            "stop_price_ref": 350.1,
             "max_hold_days": 40
           },
-          "exit_hint": "碰布林上軌停利（今天約295.25）；跌破買進價10%停損；最多持有40個交易日",
-          "name": "技嘉",
-          "industry": "電腦及週邊設備業",
-          "pct": -7.52212389380531,
-          "rank": 2
+          "exit_hint": "碰布林上軌停利（今天約640.48）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "景碩",
+          "industry": "半導體業",
+          "pct": -6.937799043062201,
+          "rank": 1
         },
         {
           "strategy": "reversal",
@@ -337,31 +305,319 @@
           "code": "8046",
           "matched": true,
           "reasons": [
-            "RSI 27 超賣",
+            "RSI 26 超賣",
             "觸及布林下軌"
           ],
           "evidence_level": "validated",
-          "rsi": 27.4,
+          "rsi": 26.0,
           "band_touch": "touched",
-          "dist_to_lower_pct": -3.67,
+          "dist_to_lower_pct": -5.13,
           "bonus_count": 0,
-          "current": 516.0,
-          "ma5": 599.0,
-          "ma20": 705.2,
-          "bb_lower": 535.68,
-          "bb_upper": 874.72,
+          "current": 483.5,
+          "ma5": 563.1,
+          "ma20": 685.38,
+          "bb_lower": 509.64,
+          "bb_upper": 861.11,
           "exit_plan": {
             "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 874.72,
+            "target_price_today": 861.11,
             "stop_pct": 10.0,
-            "stop_price_ref": 464.4,
+            "stop_price_ref": 435.15,
             "max_hold_days": 40
           },
-          "exit_hint": "碰布林上軌停利（今天約874.72）；跌破買進價10%停損；最多持有40個交易日",
+          "exit_hint": "碰布林上軌停利（今天約861.11）；跌破買進價10%停損；最多持有40個交易日",
           "name": "南電",
           "industry": "電子零組件業",
-          "pct": -6.6907775768535265,
+          "pct": -6.2984496124031,
+          "rank": 2
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "2409",
+          "matched": true,
+          "reasons": [
+            "RSI 30 超賣",
+            "觸及布林下軌"
+          ],
+          "evidence_level": "validated",
+          "rsi": 29.8,
+          "band_touch": "touched",
+          "dist_to_lower_pct": -3.63,
+          "bonus_count": 0,
+          "current": 20.45,
+          "ma5": 22.56,
+          "ma20": 24.91,
+          "bb_lower": 21.22,
+          "bb_upper": 28.6,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 28.6,
+            "stop_pct": 10.0,
+            "stop_price_ref": 18.41,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約28.60）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "友達",
+          "industry": "光電業",
+          "pct": -5.76036866359447,
           "rank": 3
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "6715",
+          "matched": true,
+          "reasons": [
+            "RSI 29 超賣",
+            "接近布林下軌（0.2%）"
+          ],
+          "evidence_level": "validated",
+          "rsi": 28.8,
+          "band_touch": "near",
+          "dist_to_lower_pct": 0.19,
+          "bonus_count": 0,
+          "current": 218.5,
+          "ma5": 240.9,
+          "ma20": 287.23,
+          "bb_lower": 218.08,
+          "bb_upper": 356.37,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 356.37,
+            "stop_pct": 10.0,
+            "stop_price_ref": 196.65,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約356.37）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "嘉基",
+          "industry": "電子零組件業",
+          "pct": -5.206073752711497,
+          "rank": 4
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "6209",
+          "matched": true,
+          "reasons": [
+            "RSI 29 超賣",
+            "接近布林下軌（0.1%）"
+          ],
+          "evidence_level": "validated",
+          "rsi": 28.8,
+          "band_touch": "near",
+          "dist_to_lower_pct": 0.05,
+          "bonus_count": 0,
+          "current": 44.15,
+          "ma5": 48.42,
+          "ma20": 58.54,
+          "bb_lower": 44.13,
+          "bb_upper": 72.96,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 72.96,
+            "stop_pct": 10.0,
+            "stop_price_ref": 39.73,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約72.96）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "今國光",
+          "industry": "光電業",
+          "pct": -3.179824561403508,
+          "rank": 5
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "2439",
+          "matched": true,
+          "reasons": [
+            "RSI 24 超賣",
+            "接近布林下軌（0.2%）"
+          ],
+          "evidence_level": "validated",
+          "rsi": 24.2,
+          "band_touch": "near",
+          "dist_to_lower_pct": 0.25,
+          "bonus_count": 0,
+          "current": 51.5,
+          "ma5": 54.0,
+          "ma20": 60.01,
+          "bb_lower": 51.37,
+          "bb_upper": 68.66,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 68.66,
+            "stop_pct": 10.0,
+            "stop_price_ref": 46.35,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約68.66）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "美律",
+          "industry": "通信網路業",
+          "pct": -3.0131826741996237,
+          "rank": 6
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "2324",
+          "matched": true,
+          "reasons": [
+            "RSI 28 超賣",
+            "接近布林下軌（0.4%）"
+          ],
+          "evidence_level": "validated",
+          "rsi": 28.5,
+          "band_touch": "near",
+          "dist_to_lower_pct": 0.4,
+          "bonus_count": 0,
+          "current": 23.35,
+          "ma5": 24.33,
+          "ma20": 25.99,
+          "bb_lower": 23.26,
+          "bb_upper": 28.73,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 28.73,
+            "stop_pct": 10.0,
+            "stop_price_ref": 21.02,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約28.73）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "仁寶",
+          "industry": "電腦及週邊設備業",
+          "pct": -2.7083333333333335,
+          "rank": 7
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "4967",
+          "matched": true,
+          "reasons": [
+            "RSI 28 超賣",
+            "觸及布林下軌"
+          ],
+          "evidence_level": "validated",
+          "rsi": 27.8,
+          "band_touch": "touched",
+          "dist_to_lower_pct": -2.99,
+          "bonus_count": 0,
+          "current": 192.0,
+          "ma5": 207.9,
+          "ma20": 227.82,
+          "bb_lower": 197.93,
+          "bb_upper": 257.72,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 257.72,
+            "stop_pct": 10.0,
+            "stop_price_ref": 172.8,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約257.72）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "十銓",
+          "industry": "半導體業",
+          "pct": -2.5380710659898478,
+          "rank": 8
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "2376",
+          "matched": true,
+          "reasons": [
+            "RSI 22 超賣",
+            "觸及布林下軌"
+          ],
+          "evidence_level": "validated",
+          "rsi": 22.0,
+          "band_touch": "touched",
+          "dist_to_lower_pct": -3.3,
+          "bonus_count": 0,
+          "current": 204.0,
+          "ma5": 224.1,
+          "ma20": 254.03,
+          "bb_lower": 210.96,
+          "bb_upper": 297.09,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 297.09,
+            "stop_pct": 10.0,
+            "stop_price_ref": 183.6,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約297.09）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "技嘉",
+          "industry": "電腦及週邊設備業",
+          "pct": -2.3923444976076556,
+          "rank": 9
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "4915",
+          "matched": true,
+          "reasons": [
+            "RSI 29 超賣",
+            "觸及布林下軌"
+          ],
+          "evidence_level": "validated",
+          "rsi": 28.6,
+          "band_touch": "touched",
+          "dist_to_lower_pct": -0.16,
+          "bonus_count": 0,
+          "current": 40.5,
+          "ma5": 42.13,
+          "ma20": 43.58,
+          "bb_lower": 40.56,
+          "bb_upper": 46.6,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 46.6,
+            "stop_pct": 10.0,
+            "stop_price_ref": 36.45,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約46.60）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "致伸",
+          "industry": "電子零組件業",
+          "pct": -1.8181818181818181,
+          "rank": 10
+        },
+        {
+          "strategy": "reversal",
+          "strategy_label": "跌深反彈",
+          "code": "8210",
+          "matched": true,
+          "reasons": [
+            "RSI 28 超賣",
+            "接近布林下軌（1.8%）"
+          ],
+          "evidence_level": "validated",
+          "rsi": 28.3,
+          "band_touch": "near",
+          "dist_to_lower_pct": 1.76,
+          "bonus_count": 0,
+          "current": 395.5,
+          "ma5": 419.6,
+          "ma20": 463.95,
+          "bb_lower": 388.66,
+          "bb_upper": 539.24,
+          "exit_plan": {
+            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
+            "target_price_today": 539.24,
+            "stop_pct": 10.0,
+            "stop_price_ref": 355.95,
+            "max_hold_days": 40
+          },
+          "exit_hint": "碰布林上軌停利（今天約539.24）；跌破買進價10%停損；最多持有40個交易日",
+          "name": "勤誠",
+          "industry": "電腦及週邊設備業",
+          "pct": -1.0012515644555695,
+          "rank": 11
         },
         {
           "strategy": "reversal",
@@ -370,30 +626,30 @@
           "matched": true,
           "reasons": [
             "RSI 28 超賣",
-            "接近布林下軌（0.0%）"
+            "接近布林下軌（1.7%）"
           ],
           "evidence_level": "validated",
-          "rsi": 28.0,
+          "rsi": 27.7,
           "band_touch": "near",
-          "dist_to_lower_pct": 0.04,
+          "dist_to_lower_pct": 1.69,
           "bonus_count": 0,
-          "current": 45.6,
-          "ma5": 50.65,
-          "ma20": 57.81,
-          "bb_lower": 45.58,
-          "bb_upper": 70.03,
+          "current": 45.15,
+          "ma5": 48.66,
+          "ma20": 56.6,
+          "bb_lower": 44.4,
+          "bb_upper": 68.79,
           "exit_plan": {
             "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 70.03,
+            "target_price_today": 68.79,
             "stop_pct": 10.0,
-            "stop_price_ref": 41.04,
+            "stop_price_ref": 40.63,
             "max_hold_days": 40
           },
-          "exit_hint": "碰布林上軌停利（今天約70.03）；跌破買進價10%停損；最多持有40個交易日",
+          "exit_hint": "碰布林上軌停利（今天約68.79）；跌破買進價10%停損；最多持有40個交易日",
           "name": "晶彩科",
           "industry": "光電業",
-          "pct": -4.50261780104712,
-          "rank": 4
+          "pct": -0.9868421052631579,
+          "rank": 12
         },
         {
           "strategy": "reversal",
@@ -401,191 +657,31 @@
           "code": "6831",
           "matched": true,
           "reasons": [
-            "RSI 30 超賣",
-            "觸及布林下軌"
+            "RSI 29 超賣",
+            "接近布林下軌（1.3%）"
           ],
           "evidence_level": "validated",
-          "rsi": 29.6,
-          "band_touch": "touched",
-          "dist_to_lower_pct": -0.75,
+          "rsi": 29.4,
+          "band_touch": "near",
+          "dist_to_lower_pct": 1.34,
           "bonus_count": 0,
-          "current": 207.0,
-          "ma5": 227.5,
-          "ma20": 254.5,
-          "bb_lower": 208.56,
-          "bb_upper": 300.44,
+          "current": 205.5,
+          "ma5": 220.5,
+          "ma20": 250.22,
+          "bb_lower": 202.78,
+          "bb_upper": 297.67,
           "exit_plan": {
             "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 300.44,
+            "target_price_today": 297.67,
             "stop_pct": 10.0,
-            "stop_price_ref": 186.3,
+            "stop_price_ref": 184.95,
             "max_hold_days": 40
           },
-          "exit_hint": "碰布林上軌停利（今天約300.44）；跌破買進價10%停損；最多持有40個交易日",
+          "exit_hint": "碰布林上軌停利（今天約297.67）；跌破買進價10%停損；最多持有40個交易日",
           "name": "邁科",
           "industry": "電腦及週邊設備業",
-          "pct": -4.166666666666666,
-          "rank": 5
-        },
-        {
-          "strategy": "reversal",
-          "strategy_label": "跌深反彈",
-          "code": "6209",
-          "matched": true,
-          "reasons": [
-            "RSI 30 超賣",
-            "觸及布林下軌"
-          ],
-          "evidence_level": "validated",
-          "rsi": 29.7,
-          "band_touch": "touched",
-          "dist_to_lower_pct": -0.77,
-          "bonus_count": 0,
-          "current": 45.6,
-          "ma5": 50.37,
-          "ma20": 59.95,
-          "bb_lower": 45.95,
-          "bb_upper": 73.94,
-          "exit_plan": {
-            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 73.94,
-            "stop_pct": 10.0,
-            "stop_price_ref": 41.04,
-            "max_hold_days": 40
-          },
-          "exit_hint": "碰布林上軌停利（今天約73.94）；跌破買進價10%停損；最多持有40個交易日",
-          "name": "今國光",
-          "industry": "光電業",
-          "pct": -3.8988408851422554,
-          "rank": 6
-        },
-        {
-          "strategy": "reversal",
-          "strategy_label": "跌深反彈",
-          "code": "4967",
-          "matched": true,
-          "reasons": [
-            "RSI 29 超賣",
-            "觸及布林下軌"
-          ],
-          "evidence_level": "validated",
-          "rsi": 29.3,
-          "band_touch": "touched",
-          "dist_to_lower_pct": -3.83,
-          "bonus_count": 0,
-          "current": 197.0,
-          "ma5": 214.4,
-          "ma20": 230.22,
-          "bb_lower": 204.85,
-          "bb_upper": 255.6,
-          "exit_plan": {
-            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 255.6,
-            "stop_pct": 10.0,
-            "stop_price_ref": 177.3,
-            "max_hold_days": 40
-          },
-          "exit_hint": "碰布林上軌停利（今天約255.60）；跌破買進價10%停損；最多持有40個交易日",
-          "name": "十銓",
-          "industry": "半導體業",
-          "pct": -3.6674816625916873,
-          "rank": 7
-        },
-        {
-          "strategy": "reversal",
-          "strategy_label": "跌深反彈",
-          "code": "3338",
-          "matched": true,
-          "reasons": [
-            "RSI 29 超賣",
-            "觸及布林下軌"
-          ],
-          "evidence_level": "validated",
-          "rsi": 28.9,
-          "band_touch": "touched",
-          "dist_to_lower_pct": -0.13,
-          "bonus_count": 0,
-          "current": 36.4,
-          "ma5": 39.4,
-          "ma20": 43.4,
-          "bb_lower": 36.45,
-          "bb_upper": 50.36,
-          "exit_plan": {
-            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 50.36,
-            "stop_pct": 10.0,
-            "stop_price_ref": 32.76,
-            "max_hold_days": 40
-          },
-          "exit_hint": "碰布林上軌停利（今天約50.36）；跌破買進價10%停損；最多持有40個交易日",
-          "name": "泰碩",
-          "industry": "電子零組件業",
-          "pct": -2.9333333333333336,
-          "rank": 8
-        },
-        {
-          "strategy": "reversal",
-          "strategy_label": "跌深反彈",
-          "code": "8210",
-          "matched": true,
-          "reasons": [
-            "RSI 29 超賣",
-            "接近布林下軌（1.1%）"
-          ],
-          "evidence_level": "validated",
-          "rsi": 28.7,
-          "band_touch": "near",
-          "dist_to_lower_pct": 1.11,
-          "bonus_count": 0,
-          "current": 399.5,
-          "ma5": 429.5,
-          "ma20": 471.43,
-          "bb_lower": 395.12,
-          "bb_upper": 547.73,
-          "exit_plan": {
-            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 547.73,
-            "stop_pct": 10.0,
-            "stop_price_ref": 359.55,
-            "max_hold_days": 40
-          },
-          "exit_hint": "碰布林上軌停利（今天約547.73）；跌破買進價10%停損；最多持有40個交易日",
-          "name": "勤誠",
-          "industry": "電腦及週邊設備業",
-          "pct": -2.5609756097560976,
-          "rank": 9
-        },
-        {
-          "strategy": "reversal",
-          "strategy_label": "跌深反彈",
-          "code": "3189",
-          "matched": true,
-          "reasons": [
-            "RSI 30 超賣",
-            "接近布林下軌（1.4%）"
-          ],
-          "evidence_level": "validated",
-          "rsi": 30.0,
-          "band_touch": "near",
-          "dist_to_lower_pct": 1.38,
-          "bonus_count": 0,
-          "current": 418.0,
-          "ma5": 460.7,
-          "ma20": 527.05,
-          "bb_lower": 412.33,
-          "bb_upper": 641.77,
-          "exit_plan": {
-            "target_rule": "收盤碰到布林上軌就停利（上軌每天會變動）",
-            "target_price_today": 641.77,
-            "stop_pct": 10.0,
-            "stop_price_ref": 376.2,
-            "max_hold_days": 40
-          },
-          "exit_hint": "碰布林上軌停利（今天約641.77）；跌破買進價10%停損；最多持有40個交易日",
-          "name": "景碩",
-          "industry": "半導體業",
-          "pct": -2.2222222222222223,
-          "rank": 10
+          "pct": -0.7246376811594203,
+          "rank": 13
         }
       ]
     },
@@ -606,20 +702,20 @@
           "code": "2466",
           "matched": true,
           "reasons": [
-            "近120日漲幅+676.9%，全市場前20名"
+            "近120日漲幅+706.4%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 383.0,
-          "return_pct": 676.9,
+          "current": 404.0,
+          "return_pct": 706.4,
           "lookback_days": 120,
-          "avg_turnover": 1302288824,
-          "ma20": 399.25,
+          "avg_turnover": 1247851404,
+          "ma20": 399.32,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 1,
           "name": "冠西電",
           "industry": "光電業",
-          "pct": 3.234501347708895
+          "pct": 5.483028720626632
         },
         {
           "strategy": "leaders",
@@ -627,20 +723,20 @@
           "code": "2033",
           "matched": true,
           "reasons": [
-            "近120日漲幅+350.5%，全市場前20名"
+            "近120日漲幅+357.5%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 70.5,
-          "return_pct": 350.5,
+          "current": 71.6,
+          "return_pct": 357.5,
           "lookback_days": 120,
-          "avg_turnover": 115366311,
-          "ma20": 68.84,
+          "avg_turnover": 102058892,
+          "ma20": 68.4,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 2,
           "name": "佳大",
           "industry": "鋼鐵工業",
-          "pct": 4.599406528189911
+          "pct": 1.5602836879432627
         },
         {
           "strategy": "leaders",
@@ -648,20 +744,20 @@
           "code": "6225",
           "matched": true,
           "reasons": [
-            "近120日漲幅+317.3%，全市場前20名"
+            "近120日漲幅+306.7%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 99.1,
-          "return_pct": 317.3,
+          "current": 97.6,
+          "return_pct": 306.7,
           "lookback_days": 120,
-          "avg_turnover": 13640558,
-          "ma20": 90.21,
+          "avg_turnover": 13498953,
+          "ma20": 91.11,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 3,
           "name": "天瀚",
           "industry": "光電業",
-          "pct": -0.6018054162487463
+          "pct": -1.513622603430878
         },
         {
           "strategy": "leaders",
@@ -669,20 +765,20 @@
           "code": "6957",
           "matched": true,
           "reasons": [
-            "近120日漲幅+160.5%，全市場前20名"
+            "近120日漲幅+161.7%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 497.5,
-          "return_pct": 160.5,
+          "current": 496.0,
+          "return_pct": 161.7,
           "lookback_days": 120,
-          "avg_turnover": 260318514,
-          "ma20": 436.07,
+          "avg_turnover": 265045964,
+          "ma20": 440.73,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 4,
           "name": "裕慶-KY",
           "industry": "其他業",
-          "pct": -1.8737672583826428
+          "pct": -0.3015075376884422
         },
         {
           "strategy": "leaders",
@@ -690,20 +786,20 @@
           "code": "2254",
           "matched": true,
           "reasons": [
-            "近120日漲幅+113.6%，全市場前20名"
+            "近120日漲幅+113.2%，全市場前20名"
           ],
           "evidence_level": "experimental",
           "current": 127.5,
-          "return_pct": 113.6,
+          "return_pct": 113.2,
           "lookback_days": 120,
-          "avg_turnover": 324794302,
-          "ma20": 114.38,
+          "avg_turnover": 321948761,
+          "ma20": 115.28,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 5,
           "name": "巨鎧精密-創",
           "industry": "",
-          "pct": 2.4096385542168677
+          "pct": 0.0
         },
         {
           "strategy": "leaders",
@@ -711,20 +807,20 @@
           "code": "2468",
           "matched": true,
           "reasons": [
-            "近120日漲幅+91.5%，全市場前20名"
+            "近120日漲幅+90.6%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 72.3,
-          "return_pct": 91.5,
+          "current": 73.0,
+          "return_pct": 90.6,
           "lookback_days": 120,
-          "avg_turnover": 3081485341,
-          "ma20": 69.69,
+          "avg_turnover": 3337605885,
+          "ma20": 69.26,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 6,
           "name": "華經",
           "industry": "資訊服務業",
-          "pct": 2.263083451202263
+          "pct": 0.9681881051175657
         },
         {
           "strategy": "leaders",
@@ -732,20 +828,20 @@
           "code": "7765",
           "matched": true,
           "reasons": [
-            "近120日漲幅+85.2%，全市場前20名"
+            "近120日漲幅+85.6%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 457.5,
-          "return_pct": 85.2,
+          "current": 464.0,
+          "return_pct": 85.6,
           "lookback_days": 120,
-          "avg_turnover": 2706531127,
-          "ma20": 337.7,
+          "avg_turnover": 3230453223,
+          "ma20": 346.1,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 7,
           "name": "中華資安",
           "industry": "數位雲端",
-          "pct": 9.975961538461538
+          "pct": 1.4207650273224044
         },
         {
           "strategy": "leaders",
@@ -759,7 +855,7 @@
           "current": 33.6,
           "return_pct": 84.1,
           "lookback_days": 120,
-          "avg_turnover": 227516987,
+          "avg_turnover": 184666390,
           "ma20": 36.45,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
@@ -771,128 +867,23 @@
         {
           "strategy": "leaders",
           "strategy_label": "強勢股觀察",
-          "code": "6782",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+80.1%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 343.0,
-          "return_pct": 80.1,
-          "lookback_days": 120,
-          "avg_turnover": 270358354,
-          "ma20": 308.15,
-          "above_ma60": true,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 9,
-          "name": "視陽",
-          "industry": "生技醫療業",
-          "pct": 1.6296296296296295
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "6226",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+76.8%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 21.3,
-          "return_pct": 76.8,
-          "lookback_days": 120,
-          "avg_turnover": 76826028,
-          "ma20": 25.41,
-          "above_ma60": false,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 10,
-          "name": "光鼎",
-          "industry": "光電業",
-          "pct": -1.8433179723502304
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "1303",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+75.2%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 201.5,
-          "return_pct": 75.2,
-          "lookback_days": 120,
-          "avg_turnover": 19642348759,
-          "ma20": 244.1,
-          "above_ma60": false,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 11,
-          "name": "南亞",
-          "industry": "塑膠工業",
-          "pct": -9.438202247191011
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "6213",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+66.7%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 430.0,
-          "return_pct": 66.7,
-          "lookback_days": 120,
-          "avg_turnover": 9021566553,
-          "ma20": 466.75,
-          "above_ma60": false,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 12,
-          "name": "聯茂",
-          "industry": "電子零組件業",
-          "pct": -7.127429805615551
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "1709",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+64.7%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 34.25,
-          "return_pct": 64.7,
-          "lookback_days": 120,
-          "avg_turnover": 415827010,
-          "ma20": 41.11,
-          "above_ma60": false,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 13,
-          "name": "和益",
-          "industry": "化學工業",
-          "pct": -4.195804195804196
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
           "code": "6416",
           "matched": true,
           "reasons": [
-            "近120日漲幅+58.5%，全市場前20名"
+            "近120日漲幅+74.2%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 133.0,
-          "return_pct": 58.5,
+          "current": 146.0,
+          "return_pct": 74.2,
           "lookback_days": 120,
-          "avg_turnover": 275493209,
-          "ma20": 116.55,
+          "avg_turnover": 381046994,
+          "ma20": 118.53,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 14,
+          "rank": 9,
           "name": "瑞祺電通",
           "industry": "通信網路業",
-          "pct": 9.917355371900827
+          "pct": 9.774436090225564
         },
         {
           "strategy": "leaders",
@@ -900,20 +891,62 @@
           "code": "2471",
           "matched": true,
           "reasons": [
-            "近120日漲幅+56.8%，全市場前20名"
+            "近120日漲幅+69.6%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 83.6,
-          "return_pct": 56.8,
+          "current": 91.9,
+          "return_pct": 69.6,
           "lookback_days": 120,
-          "avg_turnover": 1545590476,
-          "ma20": 71.72,
+          "avg_turnover": 1621930817,
+          "ma20": 72.41,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 15,
+          "rank": 10,
           "name": "資通",
           "industry": "資訊服務業",
-          "pct": 10.0
+          "pct": 9.92822966507177
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "6782",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+67.9%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 326.5,
+          "return_pct": 67.9,
+          "lookback_days": 120,
+          "avg_turnover": 278004200,
+          "ma20": 310.82,
+          "above_ma60": true,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 11,
+          "name": "視陽",
+          "industry": "生技醫療業",
+          "pct": -4.810495626822157
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "6226",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+66.1%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 20.6,
+          "return_pct": 66.1,
+          "lookback_days": 120,
+          "avg_turnover": 73221829,
+          "ma20": 24.97,
+          "above_ma60": false,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 12,
+          "name": "光鼎",
+          "industry": "光電業",
+          "pct": -3.286384976525821
         },
         {
           "strategy": "leaders",
@@ -921,20 +954,83 @@
           "code": "6614",
           "matched": true,
           "reasons": [
-            "近120日漲幅+52.5%，全市場前20名"
+            "近120日漲幅+63.0%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 61.4,
-          "return_pct": 52.5,
+          "current": 67.5,
+          "return_pct": 63.0,
           "lookback_days": 120,
-          "avg_turnover": 276237975,
-          "ma20": 48.09,
+          "avg_turnover": 334223412,
+          "ma20": 49.44,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 16,
+          "rank": 13,
           "name": "資拓宏宇",
           "industry": "數位雲端",
-          "pct": 9.838998211091235
+          "pct": 9.93485342019544
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "6213",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+60.0%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 428.0,
+          "return_pct": 60.0,
+          "lookback_days": 120,
+          "avg_turnover": 8827745383,
+          "ma20": 464.15,
+          "above_ma60": false,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 14,
+          "name": "聯茂",
+          "industry": "電子零組件業",
+          "pct": -0.46511627906976744
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "1709",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+59.2%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 33.35,
+          "return_pct": 59.2,
+          "lookback_days": 120,
+          "avg_turnover": 343964216,
+          "ma20": 40.22,
+          "above_ma60": false,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 15,
+          "name": "和益",
+          "industry": "化學工業",
+          "pct": -2.627737226277372
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "1303",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+47.4%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 186.5,
+          "return_pct": 47.4,
+          "lookback_days": 120,
+          "avg_turnover": 19230507048,
+          "ma20": 239.72,
+          "above_ma60": false,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 16,
+          "name": "南亞",
+          "industry": "塑膠工業",
+          "pct": -7.444168734491314
         },
         {
           "strategy": "leaders",
@@ -942,41 +1038,20 @@
           "code": "6933",
           "matched": true,
           "reasons": [
-            "近120日漲幅+52.3%，全市場前20名"
+            "近120日漲幅+45.9%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 236.0,
-          "return_pct": 52.3,
+          "current": 229.0,
+          "return_pct": 45.9,
           "lookback_days": 120,
-          "avg_turnover": 254416556,
-          "ma20": 258.05,
+          "avg_turnover": 242629137,
+          "ma20": 255.45,
           "above_ma60": false,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
           "rank": 17,
           "name": "AMAX-KY",
           "industry": "電腦及週邊設備業",
-          "pct": -2.6804123711340204
-        },
-        {
-          "strategy": "leaders",
-          "strategy_label": "強勢股觀察",
-          "code": "6672",
-          "matched": true,
-          "reasons": [
-            "近120日漲幅+47.5%，全市場前20名"
-          ],
-          "evidence_level": "experimental",
-          "current": 327.5,
-          "return_pct": 47.5,
-          "lookback_days": 120,
-          "avg_turnover": 3312984089,
-          "ma20": 398.48,
-          "above_ma60": false,
-          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 18,
-          "name": "騰輝電子-KY",
-          "industry": "電子零組件業",
-          "pct": -3.392330383480826
+          "pct": -2.9661016949152543
         },
         {
           "strategy": "leaders",
@@ -984,41 +1059,62 @@
           "code": "3029",
           "matched": true,
           "reasons": [
-            "近120日漲幅+47.1%，全市場前20名"
+            "近120日漲幅+44.6%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 150.0,
-          "return_pct": 47.1,
+          "current": 147.5,
+          "return_pct": 44.6,
           "lookback_days": 120,
-          "avg_turnover": 1159996331,
-          "ma20": 130.55,
+          "avg_turnover": 1168921953,
+          "ma20": 131.43,
           "above_ma60": true,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 19,
+          "rank": 18,
           "name": "零壹",
           "industry": "資訊服務業",
-          "pct": 3.4482758620689653
+          "pct": -1.6666666666666667
         },
         {
           "strategy": "leaders",
           "strategy_label": "強勢股觀察",
-          "code": "3605",
+          "code": "6672",
           "matched": true,
           "reasons": [
-            "近120日漲幅+44.5%，全市場前20名"
+            "近120日漲幅+37.7%，全市場前20名"
           ],
           "evidence_level": "experimental",
-          "current": 104.5,
-          "return_pct": 44.5,
+          "current": 312.0,
+          "return_pct": 37.7,
           "lookback_days": 120,
-          "avg_turnover": 897542192,
-          "ma20": 104.42,
+          "avg_turnover": 3270386934,
+          "ma20": 391.12,
           "above_ma60": false,
           "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
-          "rank": 20,
-          "name": "宏致",
+          "rank": 19,
+          "name": "騰輝電子-KY",
           "industry": "電子零組件業",
-          "pct": -2.336448598130841
+          "pct": -4.732824427480916
+        },
+        {
+          "strategy": "leaders",
+          "strategy_label": "強勢股觀察",
+          "code": "2395",
+          "matched": true,
+          "reasons": [
+            "近120日漲幅+35.1%，全市場前20名"
+          ],
+          "evidence_level": "experimental",
+          "current": 660.0,
+          "return_pct": 35.1,
+          "lookback_days": 120,
+          "avg_turnover": 1809834021,
+          "ma20": 611.7,
+          "above_ma60": true,
+          "exit_hint": "每月檢視一次，跌出前20名就換掉；不是買進建議",
+          "rank": 20,
+          "name": "研華",
+          "industry": "電腦及週邊設備業",
+          "pct": -2.366863905325444
         }
       ]
     }
